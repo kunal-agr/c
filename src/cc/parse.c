@@ -4,7 +4,6 @@
 #include "cc.h"
 
 static Const *constexpr(void);
-static Node  *stmt(void);
 static Node  *pif(void);
 static Node  *pfor(void);
 static Node  *dowhile(void);
